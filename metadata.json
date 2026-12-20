@@ -1,0 +1,6 @@
+{
+  "name": "A Little World For Shuna Pakhi",
+  "description": "A soft, personal, interactive romantic surprise and self-care digital gift created for Shuna Pakhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
